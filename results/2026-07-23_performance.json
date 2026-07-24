@@ -1,0 +1,84 @@
+[
+  {
+    "tag": "Qwen36-35B-A3B | oMLX LLM no-MTP f16-KV | 64K",
+    "pp_tps": 1037.1,
+    "tg_tps": 63.1,
+    "ttft_s": 60.72,
+    "total_s": 64.73,
+    "pp_tokens": 62968,
+    "tg_tokens": 256,
+    "draft_acc": null
+  },
+  {
+    "tag": "Laguna S-2.1 oQ2e | oMLX LLM f16-KV | 64K",
+    "pp_tps": 288.5,
+    "tg_tps": 29.2,
+    "ttft_s": 206.23,
+    "total_s": 214.76,
+    "pp_tokens": 59506,
+    "tg_tokens": 256,
+    "draft_acc": null
+  },
+  {
+    "tag": "Laguna S-2.1 oQ3e | oMLX LLM f16-KV | 64K",
+    "pp_tps": 286.0,
+    "tg_tps": 29.7,
+    "ttft_s": 208.06,
+    "total_s": 216.62,
+    "pp_tokens": 59506,
+    "tg_tokens": 256,
+    "draft_acc": null
+  },
+  {
+    "tag": "Laguna S-2.1 Q4_K_M | Tess DFlash n=15 | 8K",
+    "pp_tps": 290.3,
+    "tg_tps": 22.4,
+    "ttft_s": 26.4,
+    "total_s": 30.6,
+    "pp_tokens": 7593,
+    "tg_tokens": 99,
+    "draft_acc": 0.535,
+    "note": "8K context (DFlash validated limit); 99 tokens = task complete (not truncated)"
+  },
+  {
+    "tag": "Bonsai Q2 27B | oMLX LLM f16-KV | 64K",
+    "pp_tps": 235.3,
+    "tg_tps": 25.5,
+    "ttft_s": 267.6,
+    "total_s": 277.66,
+    "pp_tokens": 62968,
+    "tg_tokens": 256,
+    "draft_acc": null
+  },
+  {
+    "tag": "ThinkingCap 27B oQ4e | oMLX LLM no-MTP f16-KV | 64K",
+    "pp_tps": 233.0,
+    "tg_tps": 22.2,
+    "ttft_s": 270.2,
+    "total_s": 281.6,
+    "pp_tokens": 62968,
+    "tg_tokens": 256,
+    "draft_acc": null
+  },
+  {
+    "tag": "ThinkingCap 27B oQ4e | oMLX LLM MTP-d3 | 8K",
+    "pp_tps": 301.4,
+    "tg_tps": 38.5,
+    "ttft_s": 26.56,
+    "total_s": 33.24,
+    "pp_tokens": 8005,
+    "tg_tokens": 256,
+    "draft_acc": null
+  },
+  {
+    "tag": "Tess-4 35B-A3B Q8 | Tess MTP-5 | 64K",
+    "pp_tps": 831.2,
+    "tg_tps": 59.6,
+    "ttft_s": 75.9,
+    "total_s": 80.1,
+    "pp_tokens": 62968,
+    "tg_tokens": 256,
+    "draft_acc": 0.887,
+    "note": "MTP-5 speculative; 88.7% acceptance"
+  }
+]
